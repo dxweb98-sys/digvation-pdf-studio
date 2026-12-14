@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en" data-ds-mode="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>Digvation PDF Studio · Interactive Prototype</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="studio.css">
+  <script defer src="studio.js"></script>
+</head>
+<body>
+  <header class="appbar">
+    <div class="identity"><span class="logomark" aria-hidden="true"></span><strong>Digvation PDF Studio</strong></div>
+    <nav class="menus" aria-label="Application menu">
+      <button data-menu="File" aria-haspopup="dialog">File</button>
+      <button data-menu="Edit" aria-haspopup="dialog">Edit</button>
+      <button data-menu="View" aria-haspopup="dialog">View</button>
+      <button data-menu="Document" aria-haspopup="dialog">Document</button>
+    </nav>
+    <div class="app-actions">
+      <button id="commands" class="command-button"><span>Quick actions</span> <kbd>Ctrl K</kbd></button>
+      <button id="theme" aria-label="Switch to dark theme" title="Switch theme">Dark mode</button>
+    </div>
+  </header>
+  <div class="tabbar"><div id="tabs" aria-label="Open documents"></div><button id="open-tab" class="square" aria-label="Open sample" title="Open sample">+</button></div>
+  <nav class="toolbar" aria-label="Document tools">
+    <div class="group">
+      <button data-action="browse" title="Browse sample documents">Open</button>
+      <button data-action="save" class="save-button" data-doc title="Preview a derived revision">Save revision</button>
+    </div>
+    <div class="group">
+      <button data-action="pointer" class="tool active" aria-label="Select tool" aria-pressed="true" title="Select tool" data-doc>Select</button>
+      <button data-action="edit-text" title="Edit text in an authored project" data-doc>Edit text</button>
+      <button data-action="markup" title="Choose an annotation tool" data-doc>Markup</button>
+      <button data-action="note" class="tool" aria-pressed="false" title="Place a visible note" data-doc>Comment</button>
+      <button data-action="rotate" title="Rotate page clockwise" data-doc>Rotate</button>
+    </div>
+    <div class="group">
+      <button data-action="ocr" title="Preview offline OCR" data-doc>OCR</button>
+      <button data-action="search" aria-label="Find in document" title="Find in document" data-doc>Find</button>
+      <button data-action="redaction" title="Review redaction export" data-doc>Redact</button>
+    </div>
+    <div class="group trailing">
+      <button id="toggle-nav" aria-label="Toggle navigation sidebar" aria-controls="navigation" aria-expanded="true" title="Toggle navigation sidebar">Navigation</button>
+      <button id="toggle-inspector" aria-label="Toggle inspector" aria-controls="inspector" aria-expanded="true" title="Toggle inspector">Inspector</button>
+    </div>
+  </nav>
+  <main class="workspace">
+    <aside id="navigation" aria-label="Document navigation">
+      <div class="pane-title">Navigation <span id="page-count"></span></div>
+      <div class="segments">
+        <button id="nav-pages" aria-pressed="true">Pages</button>
+        <button id="nav-outline" aria-pressed="false">Outline</button>
+      </div>
+      <div id="nav-content"></div>
+    </aside>
+    <section class="center" aria-label="Document viewport">
+      <div class="viewport-bar">
+        <span id="viewport-title"></span>
+        <div class="view-tools">
+          <button data-action="zoom-out" aria-label="Zoom out" data-doc>−</button>
+          <output id="zoom-readout" aria-label="Zoom">100%</output>
+          <button data-action="zoom-in" aria-label="Zoom in" data-doc>+</button>
+          <label class="sr-only" for="fit">Page sizing</label>
+          <select id="fit" data-doc><option value="width">Fit width</option><option value="page">Fit page</option><option value="custom">Custom zoom</option></select>
+        </div>
+      </div>
+      <div id="canvas" tabindex="0" aria-label="Continuous pages"></div>
+    </section>
+    <aside id="inspector" aria-label="Document inspector">
+      <div class="pane-title">Inspector</div>
+      <div class="segments">
+        <button id="inspect-details" aria-pressed="true">Details</button>
+        <button id="inspect-activity" aria-pressed="false">Activity</button>
+      </div>
+      <div id="inspector-content"></div>
+    </aside>
+  </main>
+  <footer class="statusbar">
+    <span class="offline"><i></i> Offline prototype</span><span id="status-provenance"></span>
+    <div class="paging">
+      <button data-action="previous" aria-label="Previous page" data-doc>‹</button>
+      <span id="page-status"></span>
+      <button data-action="next" aria-label="Next page" data-doc>›</button>
+    </div>
+  </footer>
+  <div id="notice" role="status" aria-live="polite"></div>
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <header class="dialog-header"><h2 id="dialog-title" tabindex="-1"></h2><button id="close-dialog" class="square" aria-label="Close dialog">×</button></header>
+    <div id="dialog-body"></div>
+  </dialog>
+</body>
+</html>

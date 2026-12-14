@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en" data-ds-mode="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:,">
+  <title>Digvation PDF Studio · All Tools Design Review</title>
+  <link rel="stylesheet" href="tools.css">
+  <script defer src="tools-catalog.js"></script>
+  <script defer src="tools.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-icon" aria-hidden="true"></span>Digvation PDF Studio</div>
+    <div class="top-actions">
+      <span class="preview-label">Design preview</span>
+      <button id="theme" type="button">Dark mode</button>
+    </div>
+  </header>
+  <div class="workspace">
+    <nav class="sidebar" aria-label="Studio navigation">
+      <button type="button" data-view="Home">Home</button>
+      <button type="button" data-view="All Tools" aria-current="page">All Tools</button>
+      <button type="button" data-view="PDF Studio">PDF Studio</button>
+      <button type="button" data-view="Recent Files">Recent Files</button>
+      <button type="button" data-view="Workflows">Workflows</button>
+      <button type="button" data-view="Processing Queue">Processing Queue</button>
+      <button type="button" data-view="Settings">Settings</button>
+    </nav>
+    <main id="main">
+      <div class="heading">
+        <div>
+          <h1 id="view-title" tabindex="-1">All Tools</h1>
+          <p id="view-description">Find a tool and preview its workflow with sample files.</p>
+        </div>
+      </div>
+      <section id="catalog" aria-label="Tool catalog">
+        <div class="catalog-controls">
+          <label class="search-label">
+            <span>Search tools</span>
+            <input id="search" type="search" placeholder="Search by name or task" autocomplete="off">
+          </label>
+          <div class="segments" role="group" aria-label="Tool lists">
+            <button type="button" data-list="Catalog" aria-pressed="true">Catalog</button>
+            <button type="button" data-list="Favorites" aria-pressed="false">Favorites</button>
+            <button type="button" data-list="Recent tools" aria-pressed="false">Recent tools</button>
+          </div>
+        </div>
+        <div class="categories" id="categories" role="group" aria-label="Tool categories"></div>
+        <p id="results-count" class="results-count" role="status"></p>
+        <div id="tool-results"></div>
+      </section>
+      <section id="secondary-view" hidden></section>
+    </main>
+  </div>
+  <dialog id="workflow" aria-labelledby="workflow-title">
+    <header class="dialog-header">
+      <div>
+        <p class="dialog-label">Tool workflow preview</p>
+        <h2 id="workflow-title" tabindex="-1"></h2>
+      </div>
+      <button type="button" id="close-workflow" aria-label="Close workflow preview">Close</button>
+    </header>
+    <div id="workflow-body" class="dialog-body"></div>
+  </dialog>
+</body>
+</html>

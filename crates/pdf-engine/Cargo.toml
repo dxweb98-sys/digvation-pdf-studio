@@ -1,0 +1,13 @@
+[package]
+name = "digvation-pdf-engine"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+pdfium-wasm = { version = "=0.3.0", default-features = false, features = ["runtime"] }
+thiserror = "2"
+wasmtime = { version = "=51.0.1", default-features = false }
+
+[dev-dependencies]
+wasmtime = { version = "=51.0.1", default-features = false, features = ["wat"] }

@@ -1,0 +1,7 @@
+node_modules/
+dist/
+target/
+src-tauri/gen/
+
+# Private reference screenshot containing personal data.
+/source/reference/pdfguru-studio.png

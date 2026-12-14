@@ -1,0 +1,86 @@
+:root {
+  --font-interface: Inter, "Segoe UI", Arial, sans-serif;
+  --type-meta: 12px;
+  --type-control: 14px;
+  --type-card: 18px;
+  --type-section: 23px;
+  --type-page: 43px;
+  --type-home: 51px;
+  --space-tight: 8px;
+  --space-control: 12px;
+  --space-grid: 16px;
+  --space-section: 24px;
+  --radius-field: 7px;
+  --radius-button: 9px;
+  --radius-tile: 10px;
+  --radius-card: 13px;
+  --header-height: 72px;
+  --control-height: 43px;
+  --workspace-width: 1440px;
+  --properties-width: 320px;
+  --shadow-card: 0 4px 9px #233b6a06;
+  --shadow-paper: 0 4px 18px #121d3920;
+}
+
+.studio {
+  --color-background: #f8f9fc;
+  --color-surface: #fff;
+  --color-surface-muted: #edf4ff;
+  --color-text: #111a34;
+  --color-text-muted: #506180;
+  --color-border: #dce3ef;
+  --color-control-border: #c8d8f0;
+  --color-brand: #216ce0;
+  --color-brand-fill: #216ce0;
+  --color-brand-foreground: #fff;
+  --color-brand-hover: #185bbb;
+  --color-focus: #1458bc;
+  --color-canvas: #e7ebf3;
+  --color-paper: #fff;
+  --color-paper-ink: #111827;
+  --color-success-surface: #e4f6eb;
+  --color-success-text: #136a43;
+  --color-neutral-surface: #eef0f4;
+  --color-neutral-text: #515e74;
+  --color-error-text: #a92834;
+  color-scheme: light;
+  accent-color: var(--color-brand-fill);
+}
+
+.studio[data-ds-mode="dark"] {
+  --color-background: #101b2a;
+  --color-surface: #172335;
+  --color-surface-muted: #1d3048;
+  --color-text: #f2f5fc;
+  --color-text-muted: #b2bfd0;
+  --color-border: #2b3b50;
+  --color-control-border: #657f9e;
+  --color-brand: #5897f6;
+  --color-brand-fill: #2769cc;
+  --color-brand-hover: #1e58b4;
+  --color-focus: #92bbff;
+  --color-canvas: #101b2a;
+  --color-success-surface: #183b33;
+  --color-success-text: #80d7aa;
+  --color-neutral-surface: #263546;
+  --color-neutral-text: #c4cfde;
+  --color-error-text: #ff9ca3;
+  color-scheme: dark;
+}
+
+.tone-red { --icon-ink: #ef535d; --icon-surface: #ffeded; }
+.tone-green { --icon-ink: #28a982; --icon-surface: #e1f7ed; }
+.tone-blue { --icon-ink: #3176e4; --icon-surface: #e8f0ff; }
+.tone-purple { --icon-ink: #8a66d8; --icon-surface: #f1eaff; }
+.tone-gold { --icon-ink: #e9a31c; --icon-surface: #fff4db; }
+.tone-orange { --icon-ink: #f27632; --icon-surface: #ffefe1; }
+.tone-teal { --icon-ink: #139eaa; --icon-surface: #e0f5f6; }
+
+.studio :is(button, input, select, textarea, a, [tabindex]):focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .studio { scroll-behavior: auto; }
+}

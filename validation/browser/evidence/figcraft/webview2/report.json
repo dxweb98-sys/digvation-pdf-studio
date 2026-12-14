@@ -1,0 +1,95 @@
+{
+  "platform": "WebView2",
+  "checks": [
+    "Native WebView2 JS, CSS and captured assets match app/dist byte for byte",
+    "SEC-01 import button and Ctrl+O gate, curated Home filters and search",
+    "Existing All Tools search remains reachable and finds capabilities outside Home",
+    "Real draft formatting, undo/redo, find, both panel toggles and export preflight",
+    "1440, 1120, 1024 and 512 px captures, reader canvas and minimum-window controls",
+    "SQLite draft and inline formatting survive a native reload"
+  ],
+  "screenshots": [
+    {
+      "name": "home-light",
+      "width": 1440,
+      "height": 900,
+      "changed": 0.036064043209876544,
+      "chromeChanged": 0.019860485485485486,
+      "maskedTabs": 0
+    },
+    {
+      "name": "home-dark",
+      "width": 1440,
+      "height": 900,
+      "changed": 0.045689043209876545,
+      "chromeChanged": 0.028500375375375375,
+      "maskedTabs": 0
+    },
+    {
+      "name": "home-compact",
+      "width": 1120,
+      "height": 900,
+      "changed": 0.08656349206349206,
+      "chromeChanged": 0.04659749034749035,
+      "maskedTabs": 0
+    },
+    {
+      "name": "studio-light",
+      "width": 1440,
+      "height": 900,
+      "changed": 0.16787962962962963,
+      "chromeChanged": 0.060354104104104106,
+      "maskedTabs": 1
+    },
+    {
+      "name": "studio-dark",
+      "width": 1440,
+      "height": 900,
+      "changed": 0.18177083333333333,
+      "chromeChanged": 0.10697885385385385,
+      "maskedTabs": 1
+    },
+    {
+      "name": "studio-read",
+      "width": 1440,
+      "height": 900,
+      "changed": 0.14277314814814815,
+      "chromeChanged": 0.04718155655655656,
+      "maskedTabs": 1
+    },
+    {
+      "name": "studio-review",
+      "width": 1440,
+      "height": 900,
+      "changed": 0.14300154320987654,
+      "chromeChanged": 0.050497372372372375,
+      "maskedTabs": 1
+    },
+    {
+      "name": "studio-organize",
+      "width": 1440,
+      "height": 900,
+      "changed": 0.18517052469135803,
+      "chromeChanged": 0.05093531031031031,
+      "maskedTabs": 1
+    },
+    {
+      "name": "studio-compact",
+      "width": 1024,
+      "height": 768,
+      "changed": 0.22306315104166666,
+      "chromeChanged": 0.1006519214527027,
+      "maskedTabs": 1
+    },
+    {
+      "name": "studio-minimum",
+      "width": 512,
+      "height": 420,
+      "changed": 0.2484561011904762,
+      "chromeChanged": 0.121494140625,
+      "maskedTabs": 1
+    }
+  ],
+  "errors": [],
+  "unexpected": []
+}

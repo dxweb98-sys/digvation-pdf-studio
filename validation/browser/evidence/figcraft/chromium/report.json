@@ -1,0 +1,93 @@
+{
+  "platform": "Chromium",
+  "checks": [
+    "SEC-01 import button and Ctrl+O gate, curated Home filters and search",
+    "Existing All Tools search remains reachable and finds capabilities outside Home",
+    "Real draft formatting, undo/redo, find, both panel toggles and export preflight",
+    "1440, 1120, 1024 and 512 px captures, reader canvas and minimum-window controls"
+  ],
+  "screenshots": [
+    {
+      "name": "home-light",
+      "width": 1440,
+      "height": 900,
+      "changed": 0.03970138888888889,
+      "chromeChanged": 0.019275525525525524,
+      "maskedTabs": 0
+    },
+    {
+      "name": "home-dark",
+      "width": 1440,
+      "height": 900,
+      "changed": 0.04148688271604938,
+      "chromeChanged": 0.02286036036036036,
+      "maskedTabs": 0
+    },
+    {
+      "name": "home-compact",
+      "width": 1120,
+      "height": 900,
+      "changed": 0.0904047619047619,
+      "chromeChanged": 0.04185971685971686,
+      "maskedTabs": 0
+    },
+    {
+      "name": "studio-light",
+      "width": 1440,
+      "height": 900,
+      "changed": 0.15710108024691358,
+      "chromeChanged": 0.06060435435435436,
+      "maskedTabs": 0
+    },
+    {
+      "name": "studio-dark",
+      "width": 1440,
+      "height": 900,
+      "changed": 0.16404012345679012,
+      "chromeChanged": 0.1023241991991992,
+      "maskedTabs": 0
+    },
+    {
+      "name": "studio-read",
+      "width": 1440,
+      "height": 900,
+      "changed": 0.13316512345679013,
+      "chromeChanged": 0.047488113113113115,
+      "maskedTabs": 0
+    },
+    {
+      "name": "studio-review",
+      "width": 1440,
+      "height": 900,
+      "changed": 0.13265123456790123,
+      "chromeChanged": 0.05061311311311311,
+      "maskedTabs": 0
+    },
+    {
+      "name": "studio-organize",
+      "width": 1440,
+      "height": 900,
+      "changed": 0.1849375,
+      "chromeChanged": 0.051360735735735734,
+      "maskedTabs": 0
+    },
+    {
+      "name": "studio-compact",
+      "width": 1024,
+      "height": 768,
+      "changed": 0.20794169108072916,
+      "chromeChanged": 0.10014604448198199,
+      "maskedTabs": 0
+    },
+    {
+      "name": "studio-minimum",
+      "width": 512,
+      "height": 420,
+      "changed": 0.22339564732142858,
+      "chromeChanged": 0.1187890625,
+      "maskedTabs": 0
+    }
+  ],
+  "errors": [],
+  "unexpected": []
+}

@@ -1,0 +1,31 @@
+{
+  "productName": "Digvation PDF Studio",
+  "identifier": "com.digvation.pdfstudio",
+  "build": {
+    "frontendDist": "../app/dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Digvation PDF Studio",
+        "width": 1440,
+        "height": 900,
+        "minWidth": 512,
+        "minHeight": 420,
+        "decorations": false,
+        "dragDropEnabled": false
+      }
+    ],
+    "security": {
+      "capabilities": ["workspace"],
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self'; connect-src ipc: http://ipc.localhost; object-src 'none'; base-uri 'none'; form-action 'none'"
+    }
+  },
+  "bundle": {
+    "targets": ["nsis"],
+    "windows": {
+      "webviewInstallMode": { "type": "offlineInstaller" }
+    }
+  }
+}
